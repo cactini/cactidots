@@ -40,6 +40,16 @@ hl.bind(mod .. " + up", hl.dsp.focus({ direction = "up" }))
 hl.bind(mod .. " + L", hl.dsp.focus({ direction = "right" }))
 hl.bind(mod .. " + right", hl.dsp.focus({ direction = "right" }))
 
+hl.bind(mod .. " + CTRL + H", hl.dsp.workspace.move({monitor = "left"}))
+hl.bind(mod .. " + CTRL + J", hl.dsp.workspace.move({monitor = "down"}))
+hl.bind(mod .. " + CTRL + K", hl.dsp.workspace.move({monitor = "up"}))
+hl.bind(mod .. " + CTRL + L", hl.dsp.workspace.move({monitor = "right"}))
+
+hl.bind(mod .. " + SHIFT + H", hl.dsp.window.move({direction = "left"}))
+hl.bind(mod .. " + SHIFT + J", hl.dsp.window.move({direction = "down"}))
+hl.bind(mod .. " + SHIFT + K", hl.dsp.window.move({direction = "up"}))
+hl.bind(mod .. " + SHIFT + L", hl.dsp.window.move({direction = "right"}))
+
 hl.bind(mod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind(mod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
@@ -61,7 +71,7 @@ hl.bind("ALT + SHIFT" .. " + S", hl.dsp.exec_cmd("grimblast -f -n copy area"))
 
 hl.bind(mod .. " + CTRL + ALT".. " + TAB", hl.dsp.exec_cmd(terminal .. " " .. taskman))
 hl.bind(mod .. " + C", hl.dsp.exec_cmd(colorpicker .. " -a"))
-hl.bind(modshift .. " + L", hl.dsp.exec_cmd("hyprlock"))
+hl.bind(mod .. " + ESCAPE", hl.dsp.exec_cmd("hyprlock"))
 
 hl.bind("xf86audioraisevolume", hl.dsp.exec_cmd("pamixer -i 2 && ~/.local/bin/volume.sh"))
 hl.bind("xf86audiolowervolume", hl.dsp.exec_cmd("pamixer -d 2 && ~/.local/bin/volume.sh"))

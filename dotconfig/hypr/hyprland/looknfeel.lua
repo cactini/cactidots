@@ -32,14 +32,14 @@ hl.config({
         rounding       = 6,
         rounding_power = 2,
 
+        --[[
         -- Normal opacity
         active_opacity   = 0.9,
         inactive_opacity = 0.7,
-        --[[
+        --]]
         -- Study opacity
         active_opacity = 1,
         inactive_opacity = 0.9,
-        --]]
 
         blur = {
             enabled   = true,
