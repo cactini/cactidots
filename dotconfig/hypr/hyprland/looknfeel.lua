@@ -22,7 +22,7 @@ hl.config({
 
         extend_border_grab_area = 30,
         hover_icon_on_border = true,
-        resize_corner = 5,
+        resize_corner = 0,
 
         layout = "dwindle",
     },
@@ -53,7 +53,7 @@ hl.config({
 
         shadow = {
             enabled      = false,
-            range        = 300,
+            range        = 100,
             render_power = 3,
             color        = "rgba(1a1a1aaf)",
             offset = {10, 10},
